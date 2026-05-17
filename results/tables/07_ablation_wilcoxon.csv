@@ -1,0 +1,16 @@
+metric,comparison,mean_diff,p_value,significant_005
+dmr_strict,SCA-CP (Full)_vs_SCA-CP (No tier matrix),7.92753495938132e-05,0.0006516660806139112,True
+dmr_strict,SCA-CP (Full)_vs_SCA-CP (Uniform α),-0.00012169524951320095,0.0006386112041971716,True
+dmr_strict,SCA-CP (Full)_vs_SCA-CP (Binary security),-0.0001334022747039008,0.0006516660806139112,True
+dmr_strict,SCA-CP (Full)_vs_SCA-CP (No decision policy),0.0,,False
+pcc_min,SCA-CP (Full)_vs_SCA-CP (No tier matrix),-0.018816286293209684,0.005033508200606249,True
+pcc_min,SCA-CP (Full)_vs_SCA-CP (Uniform α),0.011926051783758754,0.011718685599768628,True
+pcc_min,SCA-CP (Full)_vs_SCA-CP (Binary security),0.011926051783758754,0.011718685599768628,True
+pcc_min,SCA-CP (Full)_vs_SCA-CP (No decision policy),0.0,,False
+apss,SCA-CP (Full)_vs_SCA-CP (No tier matrix),0.02745868020089651,6.103515625e-05,True
+apss,SCA-CP (Full)_vs_SCA-CP (Uniform α),0.10585080240412514,6.103515625e-05,True
+apss,SCA-CP (Full)_vs_SCA-CP (Binary security),0.09982835237686974,6.103515625e-05,True
+apss,SCA-CP (Full)_vs_SCA-CP (No decision policy),0.0,,False
+her,SCA-CP (Full)_vs_SCA-CP (No tier matrix),-0.0013210339784673088,6.103515625e-05,True
+her,SCA-CP (Full)_vs_SCA-CP (Uniform α),0.007082255022854007,6.103515625e-05,True
+her,SCA-CP (Full)_vs_SCA-CP (Binary security),0.0010934641595176224,6.103515625e-05,True

@@ -1,0 +1,2 @@
+predict_proba_sec_mean,predict_proba_sec_std,booster_predict_sec_mean,booster_predict_sec_std,speedup_mean,speedup_std,us_per_sample_proba,us_per_sample_booster
+204.531,34.352,201.198,24.8,1.03,0.22,216.488,212.961
