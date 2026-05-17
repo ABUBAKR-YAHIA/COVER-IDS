@@ -1,0 +1,26 @@
+# COVER-IDS reproducibility dependencies
+# These are the exact versions used in the published experiments.
+# Tested environment: Kaggle notebooks, Python 3.12.12, single NVIDIA T4 GPU + 4 CPU cores.
+
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.13.1
+
+# Tree-based backbones
+xgboost==3.2.0
+lightgbm==4.6.0
+
+# Plotting and visualisation
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Notebook execution
+jupyter==1.0.0
+ipykernel==6.29.5
+
+# Statistical testing
+statsmodels==0.14.4
+
+# Optional: progress bars
+tqdm==4.66.5

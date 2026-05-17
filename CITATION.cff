@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software or the SCA-CP method, please cite the accompanying paper as below."
+title: "COVER-IDS: Security-Cost-Aware Conformal Prediction for Reliable IoT Intrusion Detection"
+abstract: >-
+  COVER-IDS is a model-agnostic post-hoc reliability layer for IoT intrusion
+  detection systems. It wraps any probabilistic classifier with a class-conditional
+  conformal prediction procedure (SCA-CP) whose per-class miscoverage budgets are
+  derived from a four-tier security severity matrix, and pairs it with a deterministic
+  four-action SOC decision policy. Evaluated on CICIoT2023 (4.72M flows, 34 classes)
+  across XGBoost, LightGBM, and Random Forest backbones with a multi-seed
+  Monte-Carlo protocol of 45 runs.
+type: software
+version: "1.0.0"
+date-released: 2026-05-17
+license: MIT
+authors:
+  - family-names: "Al-Ashmali"
+    given-names: "Abubakr"
+    email: "abubakr.csc@gmail.com"
+    affiliation: "Department of Computer Science, Mangalore University, Mangaluru, Karnataka, India"
+  - family-names: "Manjaiah"
+    given-names: "D. H."
+    email: "drmdhmu@gmail.com"
+    affiliation: "Department of Computer Science, Mangalore University, Mangaluru, Karnataka, India"
+keywords:
+  - intrusion detection
+  - internet of things
+  - conformal prediction
+  - class imbalance
+  - reliable machine learning
+  - security operations
+preferred-citation:
+  type: article
+  title: "COVER-IDS: Security-Cost-Aware Conformal Prediction for Reliable IoT Intrusion Detection under Extreme Class Imbalance"
+  authors:
+    - family-names: "Al-Ashmali"
+      given-names: "Abubakr"
+    - family-names: "Manjaiah"
+      given-names: "D. H."
+  journal: "Computers & Security"
+  year: 2026
+  notes: "Submitted"

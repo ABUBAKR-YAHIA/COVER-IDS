@@ -1,0 +1,53 @@
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files (CICIoT2023 must be downloaded separately, never committed)
+data/*.csv
+data/raw/
+data/CICIoT2023/
+
+# Local results (large) - keep paper-ready CSVs in results/tables/
+*.bin
+*.pkl
+*.h5
+*.parquet
+all_runs*.json
+*.aux
+*.log
+*.out
+
+# LaTeX intermediate
+*.toc
+*.bbl
+*.blg
+*.spl
+*.synctex.gz
